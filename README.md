@@ -3,8 +3,8 @@
 **An AI-powered carbon footprint coach built for Indian households.**
 Aligned with **UN SDG 13: Climate Action**. Built as part of the Lenovo x Bharat Cares AI internship capstone.
 
-🔗 **Live demo:** _add your Streamlit link here_
-
+[🔗 **Live demo:** _add your Streamlit link here_
+](https://carbonlens-india.streamlit.app/)
 ---
 
 ## 📌 Problem Statement
