@@ -1,0 +1,13 @@
+activity,kg_co2e_per_unit,unit,note
+electricity,0.71,kWh,Approx. Indian grid average (CEA CO2 baseline database) - verify latest version
+lpg,42.5,cylinder (14.2 kg),About 2.99 kg CO2 per kg LPG
+petrol_car,0.17,km,Average petrol car
+two_wheeler,0.04,km,Petrol scooter/motorbike
+auto_rickshaw,0.07,km,CNG auto-rickshaw per vehicle-km
+bus,0.09,km,Per passenger-km
+metro_train,0.035,km,Per passenger-km (metro/rail)
+flight,0.15,km,Domestic flight per passenger-km
+diet_vegan,1.5,day,Approx. food footprint per person per day
+diet_vegetarian,1.7,day,Approx. food footprint per person per day
+diet_eggetarian,2.0,day,Approx. food footprint per person per day
+diet_nonveg,2.6,day,Approx. food footprint per person per day
