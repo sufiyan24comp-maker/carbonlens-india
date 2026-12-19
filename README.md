@@ -82,11 +82,12 @@ carbonlens-india/
 ```
 
 ## 📸 Screenshots
-_Add your screenshots here:_
-```
-![My Footprint](screenshots/footprint.png)
-![Trend and Prediction](screenshots/trend.png)
-![AI Coach](screenshots/ai_coach.png)
+<img width="1920" height="1020" alt="Screenshot 2026-12-19 091526" src="https://github.com/user-attachments/assets/40f2fcf0-1165-497d-8cb4-b941cf2ed947" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/81fbf472-d97f-4118-a657-ef8eccd7d088" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/41bbd479-a1e7-4717-96f2-99a744aafe48" />
+
 ```
 
 ## 🔮 Future Scope
@@ -100,4 +101,4 @@ _Add your screenshots here:_
 Emission factors are approximate averages, and results are estimates meant for awareness, not official carbon accounting.
 
 ## 👤 Author
-**Your Name** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/YOUR_USERNAME)
+**Mohammad Sufiyan Shajahan Shaikh** · [LinkedIn]https://www.linkedin.com/in/mohammad-sufiyan-shaikh-39266634a?utm_source=share_via&utm_content=profile&utm_medium=member_android · [GitHub](https://github.com/sufiyan24comp-maker)
